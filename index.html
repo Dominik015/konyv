@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tűzhegy Kaland</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+  <!-- OLDALSÁV -->
+  <aside class="sidebar">
+
+    <h1>Tűzhegy</h1>
+
+    <!-- HŐS + GOD MODE -->
+    <div class="hero-header">
+
+      <h2>Hős</h2>
+
+      <label class="godmode-switch">
+
+        <input type="checkbox" id="godModeToggle">
+
+        <span class="slider"></span>
+
+      </label>
+
+
+  </aside>
+
+  <!-- FŐ RÉSZ -->
+  <main class="main-content">
+
+    <div class="story-box">
+
+      <div id="storyText"></div>
+
+    </div>
+
+    
+    <!-- VÁLASZTÁSOK -->
+    <div id="choices" class="choices"></div>
+
+  </main>
+
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
